@@ -1,0 +1,13 @@
+.body {
+  background-color: solid zinc 900;
+}
+#login {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-evenly;
+  background-color: solid zinc 900;
+  background-size: contain;
+  height: 100px;
+  width: 500px;
+  margin: 10px;
+}
